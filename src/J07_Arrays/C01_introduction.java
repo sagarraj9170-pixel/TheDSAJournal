@@ -2,7 +2,7 @@ package J07_Arrays;
 import java.util.*;
 public class C01_introduction {
     public static void main(String[] args){
-        int marks[] = new int[1145];
+        int marks[] = new int[11];
 
         Scanner sc = new Scanner(System.in);
         //phy=sc.nextInt();
